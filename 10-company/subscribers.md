@@ -9,3 +9,4 @@
 - The Athletic's Android app shows 1M+ downloads on Google Play (listing updated 2026-12-16, retrieved 2026-12-23). [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/business/2026-12-google-play-athletic-app-listing.txt) <!-- fact:f_7121230d0723 kind:fact -->
 - At the time of the January 2022 acquisition announcement, The Athletic had 1.2 million subscriptions and The New York Times had nearly 8.4 million. [src](https://www.youtube.com/watch?v=piBFHIv415g) [src](https://www.youtube.com/watch?v=lk9Qy0oOpUs) <!-- fact:f_1bf828dddb3d kind:fact -->
 - As of December 2026, The New York Times has 13.76 million subscribers and a goal of 15 million. [src](https://www.youtube.com/watch?v=PJkWledmmRk) <!-- fact:f_1402e8e9e70d kind:fact -->
+- The New York Times had 13.76 million subscribers in Q3 2026, of which 13.22 million were online-only. [src](https://www.youtube.com/watch?v=qfXXhA4oTt8) <!-- fact:f_23532992c6e3 kind:fact -->

@@ -14,3 +14,4 @@
 - As of December 2026, The New York Times has over $1 billion in cash and no debt. [src](https://www.youtube.com/watch?v=PJkWledmmRk) <!-- fact:f_d2101562b41e kind:fact -->
 - The New York Times's 2025 revenue was $2.82 billion. [src](https://www.youtube.com/watch?v=qfXXhA4oTt8) <!-- fact:f_66c2aa77ff4e kind:fact -->
 - In 2025, The New York Times earned $1.43 billion from online subscriptions versus $516 million from printed-paper subscriptions, and $411 million from online ads versus $155 million from print ads. [src](https://www.youtube.com/watch?v=qfXXhA4oTt8) <!-- fact:f_757e33c4fa0c kind:fact -->
+- A YouTube commenter, quoting a New York Times statement attributed to May 10, 2023, reported that The Athletic lost $7.8 million in the quarter, up about 14% from a year earlier. This is second-hand and was not checked against the NYT source. [src](https://www.youtube.com/watch?v=NncN1D2cP5s&lc=UgxY7lu_EvLczjez8zR4AaABAg) <!-- fact:f_71eba22e9b33 kind:fact -->

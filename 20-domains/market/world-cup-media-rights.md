@@ -1,0 +1,9 @@
+# World Cup Media Rights
+
+## Facts
+- According to Football Optics, FIFA and Netflix confirmed on 17 December 2026 that Netflix holds exclusive English- and Spanish-language US rights to the 2030 and 2034 FIFA World Cups, covering every match on every subscription tier. [src](https://www.youtube.com/watch?v=wn6Qr270ByI) <!-- fact:f_f71cb1cda94f kind:fact -->
+- Football Optics reports that the price, the winning margin and the sublicensing terms of the Netflix World Cup deal had not been published. It says reported price and bidding-gap figures come from AP and Sports Business Journal and are not confirmed by FIFA or Netflix. [src](https://www.youtube.com/watch?v=wn6Qr270ByI) <!-- fact:f_9d81fa408f5a kind:fact -->
+- Business of Sport states that Netflix is reportedly paying around $3.75 billion for US rights to the 2026 and 2030 World Cups, significantly more than traditional broadcasters were willing to pay. [src](https://www.youtube.com/watch?v=oesfbbPgtP8) <!-- fact:f_5df2cd82e412 kind:fact -->
+- talkSPORT describes Netflix's winning bid for exclusive English and Spanish US rights to the 2030 and 2034 World Cups as $4 billion. [src](https://www.youtube.com/watch?v=s89InbiMgMg) <!-- fact:f_788b60d40f3d kind:fact -->
+- A YouTube commenter claims FOX paid $425 million each for the 2018 and 2022 World Cup US rights, and that ESPN, NBC and CBS dropped out of the 2030/2034 bidding once it passed $2 billion, leaving FOX and Netflix. [src](https://www.youtube.com/watch?v=oesfbbPgtP8&lc=UgwdrUCXW1vTlmlnhsV4AaABAg) <!-- fact:f_964dc6a8fda0 kind:fact -->
+- A YouTube commenter claims Netflix also holds the Women's World Cup rights from 2027, the first time those rights were awarded separately from the men's tournament. [src](https://www.youtube.com/watch?v=oesfbbPgtP8&lc=UgwdrUCXW1vTlmlnhsV4AaABAg) <!-- fact:f_753ccd44b466 kind:fact -->

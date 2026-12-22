@@ -1,0 +1,6 @@
+# Modern Love
+
+## Facts
+- The NYT's weekly "Modern Love" podcast, hosted by Anna Martin and inspired by the Times column, released the episode "What If Being Single Is the Happy Ending?" (2026-12-09), with Kris Marsh and Glynnis MacNicol discussing the challenges and joys of being single, including around the holidays. [src](https://www.youtube.com/watch?v=qkTzdt3UIMU) <!-- fact:f_63fe14999c3e kind:fact -->
+- Listeners of the Modern Love episode on singlehood responded with personal accounts, many saying they are content or happier single and feel able to enjoy life and go out alone. [src](https://www.youtube.com/watch?v=qkTzdt3UIMU&lc=Ugyfl3ajbzIyzt1do6Z4AaABAg) [src](https://www.youtube.com/watch?v=qkTzdt3UIMU&lc=UgwP2iScU3bqxZSMUlt4AaABAg) [src](https://www.youtube.com/watch?v=qkTzdt3UIMU&lc=Ugxaw-QwV-6WdNMws9t4AaABAg) <!-- fact:f_15921fddf3f7 kind:fact -->
+- Some listeners of the singlehood episode stressed that they still want or wanted a partner or marriage and children, and described grief that it may not or did not happen. [src](https://www.youtube.com/watch?v=qkTzdt3UIMU&lc=Ugyfl3ajbzIyzt1do6Z4AaABAg) [src](https://www.youtube.com/watch?v=qkTzdt3UIMU&lc=Ugyfl3ajbzIyzt1do6Z4AaABAg.AeH0dqqxW46Ae_KOI0PeaP) <!-- fact:f_0f48cd1666ef kind:fact -->

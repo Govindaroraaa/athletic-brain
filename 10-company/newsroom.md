@@ -1,0 +1,6 @@
+# Newsroom
+
+## Facts
+- In June 2023 The Athletic laid off about 20 journalists, roughly 4% of its 450-person newsroom, and planned to move more than 20 other reporters to new assignments. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/business/2023-06-ap-athletic-cuts-20-jobs.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/business/2023-06-fos-athletic-lays-off-20-reorganization.txt) <!-- fact:f_99228404a60e kind:decision -->
+- In the June 2023 reorganization The Athletic eliminated some local MLB and NHL beats due to smaller fan interest, shifting toward stories with broader appeal. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/business/2023-06-fos-athletic-lays-off-20-reorganization.txt) <!-- fact:f_3c7060b81d83 kind:decision -->
+- In July 2023 The New York Times announced it was shutting down its sports desk, with The Athletic to function as the Times' sports department. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/business/2023-07-niemanlab-nyt-shuts-sports-desk-bundle.txt) <!-- fact:f_4e047f9afb72 kind:decision -->

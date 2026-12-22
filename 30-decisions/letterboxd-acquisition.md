@@ -12,3 +12,4 @@
 - On December 7, 2026, The New York Times Company agreed to buy Letterboxd for $330 million in cash, with closing expected in the first quarter of 2027. [src](https://www.youtube.com/watch?v=UfmjpK94n_g) <!-- fact:f_6c6d3ee6a6f8 kind:decision -->
 - As of the acquisition announcement (December 2026), Letterboxd stays free, ad-supported and standalone, and its paid plans are unchanged for now. [src](https://www.youtube.com/watch?v=UfmjpK94n_g) <!-- fact:f_2565a3ba49c4 kind:fact -->
 - Engadget reports that Letterboxd's paid features may later join the New York Times bundle (per Jack AI Tech Brief, December 2026). [src](https://www.youtube.com/watch?v=UfmjpK94n_g) <!-- fact:f_66ffd4653017 kind:fact -->
+- The New York Times acquired Letterboxd for $330 million, a deal Puck (December 2026) discusses as part of the Times' expanding subscription bundle strategy. [src](https://www.youtube.com/watch?v=Zl0RkPRxuOo) <!-- fact:f_080123c759a8 kind:decision -->

@@ -1,0 +1,6 @@
+# Customer Service
+
+## Facts
+- UK reviewers have described customer support as unresponsive or unhelpful, including an ignored query about a forum ban (July 2021), a login support ticket open for over a month (April 2022) and repeated failed attempts to get login help (September 2024). [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2021-07-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2022-04-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2024-09-01.txt) <!-- fact:f_663fd2fe183e kind:fact -->
+- A UK reviewer reported in December 2025 that the help function had been turned off, leaving no way to make contact or ask for a refund. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2025-12-01.txt) <!-- fact:f_f15d7a895ae4 kind:fact -->
+- A US subscriber reported in February 2026 that the Contact Customer Care option returned an AI response advising them to clear cookies, and that they could not find a support phone number. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-us-2026-02-01.txt) <!-- fact:f_74463adc0f88 kind:fact -->

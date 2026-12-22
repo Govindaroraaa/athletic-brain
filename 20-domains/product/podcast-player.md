@@ -1,0 +1,4 @@
+# Podcast Player
+
+## Facts
+- The in-app podcast player is a recurring complaint: buggy, freezing, failing to play, losing downloads or forgetting the listening position (2022 to 2025). [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2022-09-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2023-06-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2024-11-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2025-04-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2025-06-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2025-09-01.txt) <!-- fact:f_c16bd26042f1 kind:fact -->

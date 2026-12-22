@@ -1,0 +1,5 @@
+# Podcast Ads
+
+## Facts
+- UK reviewers reported in May 2025 that ads had been added to podcasts in the app for paying subscribers, removing an ad-free benefit. One cited up to 10–15 minutes of ads in a 40-minute podcast. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2025-05-01.txt) <!-- fact:f_fd3a88d9a3b2 kind:fact -->
+- Reviewers in January and February 2026 described podcast ads for paying subscribers as newly introduced, and many said ad-free listening was a main reason they subscribed. One US reviewer said the change came with one day's notice. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2026-01-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-gb-2026-02-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-us-2026-01-02.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/athletic/data/docs/appreviews/ios-us-2026-02-01.txt) <!-- fact:f_7fb51d71507b kind:fact -->

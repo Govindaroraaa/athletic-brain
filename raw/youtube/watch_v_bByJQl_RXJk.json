@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-athletic",
+    "id": "watch?v=bByJQl-RXJk"
+  },
+  "permalink": "https://www.youtube.com/watch?v=bByJQl-RXJk",
+  "ts": "2022-04-11T09:17:54.000Z",
+  "author": "Neo4j",
+  "text": "The New York Times Knowledge Graph - Discover Neo4j AuraDB Free with Michael and Alexander\n\nNeo4j AuraDB Free: http://dev.neo4j.com/discover-aura\n\nBlog Post: https://medium.com/@mesirii/b2cc3ce6393c\nWill Lyons Repository: https://github.com/johnymontana/news-graph\n\n0:00 Welcome\n9:30 The New York Times\n1:09:00 Wrap-Up\n\nCatch-up on missed episodes from the repo! \nhttps://github.com/neo4j-examples/discoveraurafree",
+  "meta": {
+    "platform": "youtube",
+    "order": "2022-04-11T09:17:54.000Z#bByJQl-RXJk",
+    "url": "https://www.youtube.com/watch?v=bByJQl-RXJk",
+    "channel": "Neo4j",
+    "channelId": "UCvze3hU6OZBkB1vkhH2lH9Q",
+    "views": 953,
+    "durationSec": 4244
+  }
+}

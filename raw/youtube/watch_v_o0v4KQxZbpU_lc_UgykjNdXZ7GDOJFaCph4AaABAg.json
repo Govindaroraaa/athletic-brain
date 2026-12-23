@@ -1,0 +1,18 @@
+{
+  "ref": {
+    "source": "yt-athletic",
+    "id": "watch?v=o0v4KQxZbpU&lc=UgykjNdXZ7GDOJFaCph4AaABAg"
+  },
+  "permalink": "https://www.youtube.com/watch?v=o0v4KQxZbpU&lc=UgykjNdXZ7GDOJFaCph4AaABAg",
+  "ts": "2023-12-23T00:00:00.000Z",
+  "author": "@necro7281",
+  "text": "Just did a backtest on this strategy between Feb-23 to half of Aug-23 and only using the 2022 ICT entry model on the retracement to FVG after MSS. Took 50% off at 50% to TP at the same time moving SL to breakeven.\n\nReturn overall was 24.53% which is decent however most of the profits were made in June and August with 10.96% & 17.36% respectively. March and April were losing 4%-5%, and other months were gaining between 1% - 3%. Win rate was 43% and average RR was 3.\n\nThis strategy will be much more profitable when taking daily bias into account.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2023-08-22T15:00:07.000Z#o0v4KQxZbpU#c00003",
+    "kind": "comment",
+    "videoId": "o0v4KQxZbpU",
+    "likes": 341,
+    "videoTitle": "ICT Silver Bullet Strategy - No Daily Bias | With Backtest!"
+  }
+}

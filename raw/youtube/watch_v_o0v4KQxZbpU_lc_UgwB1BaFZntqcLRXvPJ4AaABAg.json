@@ -1,0 +1,18 @@
+{
+  "ref": {
+    "source": "yt-athletic",
+    "id": "watch?v=o0v4KQxZbpU&lc=UgwB1BaFZntqcLRXvPJ4AaABAg"
+  },
+  "permalink": "https://www.youtube.com/watch?v=o0v4KQxZbpU&lc=UgwB1BaFZntqcLRXvPJ4AaABAg",
+  "ts": "2023-12-23T00:00:00.000Z",
+  "author": "@Silverfox0.0.1",
+  "text": "Tried testing from June to August on NQ and it worked great. Currently backtesting ES from May to August and seeing alot more stop outs due to inducements. I even tried to include m1 CISD to rules but m1 CISD is not very useful. Perhaps higher time frame bias might help. I will try to scan the failed trades to find a common variable to improve it. Posting it here to for visibility to see if someone else has found any additional variable to include in the rules.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2023-08-22T15:00:07.000Z#o0v4KQxZbpU#c00054",
+    "kind": "comment",
+    "videoId": "o0v4KQxZbpU",
+    "likes": 20,
+    "videoTitle": "ICT Silver Bullet Strategy - No Daily Bias | With Backtest!"
+  }
+}

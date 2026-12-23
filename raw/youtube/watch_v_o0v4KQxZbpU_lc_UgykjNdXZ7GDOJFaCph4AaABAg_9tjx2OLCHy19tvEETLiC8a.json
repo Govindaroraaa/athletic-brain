@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-athletic",
+    "id": "watch?v=o0v4KQxZbpU&lc=UgykjNdXZ7GDOJFaCph4AaABAg.9tjx2OLCHy19tvEETLiC8a"
+  },
+  "permalink": "https://www.youtube.com/watch?v=o0v4KQxZbpU&lc=UgykjNdXZ7GDOJFaCph4AaABAg.9tjx2OLCHy19tvEETLiC8a",
+  "ts": "2023-12-23T00:00:00.000Z",
+  "author": "@ichigo2012hollowmask",
+  "text": "From what I've seen in my own personal trading and experiences of others, you're not going to have those good returns if you just use ICT 2022 model and don't incorporate HTF analysis + correlated markets like DXY. I think this video's strat also kinda proves that. Yes, this strat uses a form of liquidity sweeping in it's requirements but it's still a bit too rudimentary and doesn't account for type of trading day (always avoid high volatility days like FOMC, CPI, NFP etc.) as well as HTF bias (weekly candle direction along with Po3 is important). Many of the backtested days in this video were straight up losses or BE's that probably could've been avoided if it was an ES contract or you understood where the market was going in HTFs.\n\nIt just goes to show that ICT's trading models cannot be used to their fullest profitable potential until you the trader have a good idea of how to incorporate all of these concepts into your trading plan. The entries should be simple (Silver Bullet time + basic pattern like 2022 model or Judas Swing FVG) but the planning of those entries should have 3-5 levels of thought behind it (daily, weekly candle bias direction, Po3, areas of imbalance and liquidity, correlated and inverse market dynamics, economic events).",
+  "meta": {
+    "platform": "youtube",
+    "order": "2023-08-22T15:00:07.000Z#o0v4KQxZbpU#c00005",
+    "kind": "comment",
+    "videoId": "o0v4KQxZbpU",
+    "likes": 39,
+    "replyTo": "UgykjNdXZ7GDOJFaCph4AaABAg",
+    "videoTitle": "ICT Silver Bullet Strategy - No Daily Bias | With Backtest!"
+  }
+}
